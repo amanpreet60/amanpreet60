@@ -1,24 +1,22 @@
-<h1 align="center">Hi 👋, I'm Amanpreet Singh</h1>
-<h3 align="center">A passionate ML engineer from India</h3>
+# Hi, I'm Amanpreet Singh
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=amanpreet60&label=Profile%20views&color=0e75b6&style=flat" alt="amanpreet60" /> </p>
+M.Sc. candidate in Computational Science and Engineering at McMaster University (expected Feb 2027). I work on machine learning, LLM applications and data, and spent 1.5 years on Shell's ServiceNow platform team automating business workflows and building REST API integrations.
 
-- 🔭 I’m currently working on [end-to-end ML System](https://github.com/amanpreet60/Market_ml_system)
+**Open to machine learning, AI, data and software roles in Canada.**
 
-- 👯 I’m looking to collaborate on **image processing projects**
+### Selected work
 
-- 🤝 I’m looking for help with **freelance training**
+| Project | What it is |
+|---|---|
+| [repspat](https://github.com/amanpreet60/repspat) | Open-source Python package for finding repeated spatial patterns in tissue data. Presented as a [workshop](https://amanpreet60.github.io/repSpat_Workshop/) at BioC 2026 ([recording](https://www.youtube.com/watch?v=gRHf8m3fn7Y)). |
+| [Company Insight](https://github.com/amanpreet60/AgenticAI) | Multi-step LLM agent that researches a company on the web and streams a SWOT-based report. [Live demo](https://huggingface.co/spaces/aman2200/Company_insight). |
+| [Agentic RAG pipeline](https://github.com/amanpreet60/llm_agentic_rag_system) | Question answering over Wikipedia, with an LLM router that decides when to retrieve. |
+| [Cost-optimized credit risk](https://github.com/amanpreet60/Cost-Optimized-Credit-Risk-Modelling) | Loan-default models on 87,490 loans, with the decision threshold tuned to minimize expected loss. |
 
-- 📫 How to reach me **amanpreetofficial22@gmail.com**
+### Tools
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/12BQTrSXeuAIJc2I149Ja08_5PU34T5Uz/view?usp=sharing](https://drive.google.com/file/d/12BQTrSXeuAIJc2I149Ja08_5PU34T5Uz/view?usp=sharing)
+Python, SQL, R, JavaScript · scikit-learn, PyTorch, LightGBM, XGBoost · Claude API, LangChain, Chroma, Hugging Face · Docker, GitHub Actions, MLflow, ZenML
 
-- ⚡ Fun fact (Not really) **Data Scientists Spend 80% of Their Time... Cleaning Data!**
+### Contact
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/amanpreetsingh2212" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="amanpreetsingh2212" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+[Website and CV](https://amanpreet60.github.io) · [LinkedIn](https://linkedin.com/in/amanpreetsingh2212) · amanpreetofficial22@gmail.com
